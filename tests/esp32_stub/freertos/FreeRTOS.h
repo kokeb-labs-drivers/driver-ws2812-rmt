@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-ws2812-rmt authors
 /**
  * @file FreeRTOS.h
  * @brief Host stand-in for the FreeRTOS types the examples use: a tick of 10 ms (100 Hz, the

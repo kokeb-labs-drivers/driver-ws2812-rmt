@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-ws2812-rmt authors
 /**
  * @file esp32_h2_test.cpp
  * @brief The ESP-IDF port built for the ESP32-H2 (`CONFIG_IDF_TARGET_ESP32H2`), whose RMT runs from

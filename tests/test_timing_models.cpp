@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-ws2812-rmt authors
 /**
  * @file test_timing_models.cpp
  * @brief Each profile equals the intersection, computed here, of the windows of

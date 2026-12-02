@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-ws2812-rmt authors
 /**
  * @file missing_resolution_hz.cpp
  * @brief Must NOT compile: without `ResolutionHz()` the driver cannot turn nanoseconds into ticks.

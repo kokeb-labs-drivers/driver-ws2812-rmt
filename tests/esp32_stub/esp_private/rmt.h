@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-ws2812-rmt authors
 /**
  * @file rmt.h
  * @brief Host stand-in for ESP-IDF's internal RMT query: the rate the channel got

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-ws2812-rmt authors
 /**
  * @file esp_log.h
  * @brief Host stand-in for the ESP log: the format strings are kept for the test, the arguments are

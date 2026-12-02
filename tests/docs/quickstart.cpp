@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-ws2812-rmt authors
 /**
  * @file quickstart.cpp
  * @brief The Quickstart page's example, compiled by the host build (never run).

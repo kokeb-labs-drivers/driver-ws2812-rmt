@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-ws2812-rmt authors
 /**
  * @file esp32_host_hooks.hpp
  * @brief What the host stand-ins of the ESP-IDF headers share: the knobs a test sets and the calls

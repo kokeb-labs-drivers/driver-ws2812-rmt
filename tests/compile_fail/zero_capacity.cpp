@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-ws2812-rmt authors
 /**
  * @file zero_capacity.cpp
  * @brief Must NOT compile: a strip object holds at least one pixel.

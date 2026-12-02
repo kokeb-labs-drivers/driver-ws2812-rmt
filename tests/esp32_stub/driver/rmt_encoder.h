@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-ws2812-rmt authors
 /**
  * @file rmt_encoder.h
  * @brief Host stand-in for the RMT bytes encoder: the durations of each encoder are recorded.

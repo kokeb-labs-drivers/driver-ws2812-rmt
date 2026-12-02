@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-ws2812-rmt authors
 /**
  * @file esp32_basic_test.cpp
  * @brief The ESP-IDF port and the basic example on the host, over stand-ins of the ESP-IDF headers:

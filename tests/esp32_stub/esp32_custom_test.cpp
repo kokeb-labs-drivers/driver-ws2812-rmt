@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-ws2812-rmt authors
 /**
  * @file esp32_custom_test.cpp
  * @brief The custom example's own start-up on the host, over stand-ins of the ESP-IDF headers: with

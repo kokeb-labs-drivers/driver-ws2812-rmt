@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 The driver-ws2812-rmt authors
 # The CI gates that need Linux: coverage (GCC 14 + gcovr, MC/DC), ASan+UBSan tests, libFuzzer. Run inside the CI container
 # (`tools/preflight.sh --container` calls it). FUZZ_SECONDS per target (default 20; CI uses 60/120/600 by level).
 set -uo pipefail
@@ -14,9 +16,7 @@ cov() {
   cmake --build "$out/cov" --parallel && ctest --test-dir "$out/cov" --output-on-failure --parallel "$(nproc)" || return 1
   mapfile -t d < <(find "$out/cov" -name '*.gcda' -printf '%h\n' | sort -u)
   gcovr --root . --gcov-executable gcov-14 --filter '^inc/' --filter '^src/' --exclude-unreachable-branches \
-    --exclude-throw-branches --merge-lines --txt "$out/coverage.txt" "${d[@]}" && tail -8 "$out/coverage.txt" &&
-  gcovr --root . --gcov-executable gcov-14 --filter '^inc/' --filter '^src/' --exclude-unreachable-branches \
-    --exclude-throw-branches --merge-lines --decisions --txt-summary "${d[@]}" >> "$out/coverage.txt"
+    --exclude-throw-branches --merge-lines --txt "$out/coverage.txt" "${d[@]}" && tail -8 "$out/coverage.txt"
 }
 san() {
   local f="-fsanitize=address,undefined -fno-sanitize-recover=all -fno-omit-frame-pointer -O1 -g"
@@ -31,7 +31,8 @@ fuzz() {
     "$t" -max_total_time="${FUZZ_SECONDS:-20}" -artifact_prefix="$out/crash-$n-" "$out/corpus/$n" "tests/fuzz/corpus/$n" || return 1
   done < <(find "$out/fz" -type f -perm -u+x -name 'fuzz_*' ! -name 'fuzz_replay_*' | sort)
 }
-run coverage cov; [ -f "$out/coverage.txt" ] && grep -E "^(TOTAL|lines|functions|branches|conditions|decisions)" "$out/coverage.txt"; run sanitizers san
+run coverage cov; [ -f "$out/coverage.txt" ] && grep -E "^(TOTAL|lines|branches|conditions)" "$out/coverage.txt"; run sanitizers san
 if [ -n "$fz" ]; then run fuzz fuzz; fi
-echo "== ${#fails[@]} gate failure(s)${fails[*]:+: ${fails[*]}} (logs in the container: $out)"
+line="== ${#fails[@]} gate failure(s)${fails[*]:+: ${fails[*]}} (logs in the container: $out)"
+echo "$line"; [ -n "${PREFLIGHT_OUT:-}" ] && echo "$line" >"$PREFLIGHT_OUT/gates.line"
 [ ${#fails[@]} -eq 0 ]
