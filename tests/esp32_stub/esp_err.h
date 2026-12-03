@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-ws2812-rmt authors
 /**
  * @file esp_err.h
  * @brief Host stand-in for the ESP-IDF error type.

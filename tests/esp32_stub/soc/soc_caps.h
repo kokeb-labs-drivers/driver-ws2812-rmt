@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-ws2812-rmt authors
 /**
  * @file soc_caps.h
  * @brief Host stand-in for the target capabilities: an ESP32-C6 (48 words of RMT memory per

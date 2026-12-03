@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-ws2812-rmt authors
 /**
  * @file sdkconfig.h
  * @brief Host stand-in for the generated ESP-IDF configuration: no WS2812_RMT option is set, so

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-ws2812-rmt authors
 /**
  * @file replay_main.cpp
  * @brief Runs a fuzz target over saved inputs, for compilers without libFuzzer.

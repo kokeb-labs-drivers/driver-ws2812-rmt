@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-ws2812-rmt authors
 /**
  * @file test_model.cpp
  * @brief The model's constants against the driver's, checked at build time, so

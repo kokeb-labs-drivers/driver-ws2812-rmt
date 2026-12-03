@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-ws2812-rmt authors
 /**
  * @file fuzz_ws2812_rmt.cpp
  * @brief Fuzz target: the driver over a transmit path whose rate, failures and

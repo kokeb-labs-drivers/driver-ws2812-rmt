@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-ws2812-rmt authors
 /**
  * @file test_edges.cpp
  * @brief The boundaries of the arithmetic a one-edit change would move unseen: the reset wait at a

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-ws2812-rmt authors
 /**
  * @file host_ws2812_rmt_port.hpp
  * @brief The host port: the driver's hooks over a simulated transmit path, so the example runs on

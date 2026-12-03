@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-ws2812-rmt authors
 /**
  * @file ports.cpp
  * @brief The port with every optional hook, as shown on the Porting page. Compiled, never run.

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-ws2812-rmt authors
 /**
  * @file port_without_delay.cpp
  * @brief Must NOT compile: `DelayUs()` is a required hook, because the driver waits a full reset

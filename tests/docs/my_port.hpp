@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-ws2812-rmt authors
 /**
  * @file my_port.hpp
  * @brief The port shown on the Quickstart and Porting pages, compiled by the host build.

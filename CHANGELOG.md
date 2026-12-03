@@ -21,6 +21,8 @@ version bump (a minor bump before 1.0).
 - Host example with a simulated strip, ESP32 RMT port and two ESP-IDF examples, Kconfig menu, and a documentation
   site with the datasheet map, timing and colour pages.
 - Host tests against a model of the pixels written from the datasheets, and a fuzz target with the driver's promises.
+- Declares its hardware level in `driver.yml` (`hardware.level: H0`, host model only) and in the README badge; nothing
+  in this driver is verified on a chip.
 
 ### Changed
 
@@ -62,3 +64,7 @@ Review fixes made before the first release.
 **Not verified**
 
 - Hardware: the ESP32 port and the driver have not been run on a strip.
+- Takes driver-template #45: `tools/preflight.sh --container` also runs the ESP32 example builds and the MISRA scan, and
+  the host tests accept the GCC 10 floor.
+- Builds and passes its tests with the declared compiler floor, GCC 10 and Clang 13 (`language.compilers`), as the
+  weekly floor job checks.

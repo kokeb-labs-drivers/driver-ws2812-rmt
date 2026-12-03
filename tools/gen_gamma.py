@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 The driver-ws2812-rmt authors
 """Write inc/ws2812_rmt_gamma.hpp: the 256-entry gamma 2.2 table, round(255 * (v / 255) ** 2.2).
 
     python3 tools/gen_gamma.py            # rewrite the header

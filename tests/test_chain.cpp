@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-ws2812-rmt authors
 /**
  * @file test_chain.cpp
  * @brief End to end: pixel buffer -> wire -> RMT half-symbols -> a chain of

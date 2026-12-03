@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-ws2812-rmt authors
 /**
  * @file test_version.cpp
  * @brief The version getters follow the generated ws2812_rmt_version.h, so they

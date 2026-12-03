@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 The driver-ws2812-rmt authors
 # A project outside the source tree that uses only the installed package:
 # find_package(ws2812_rmt) and ws2812_rmt::ws2812_rmt. Run by tests/check_install.cmake.
 cmake_minimum_required(VERSION 3.16)
