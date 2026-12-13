@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-ws2812-rmt authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file test_harness.hpp
  * @brief A dependency-free test registry and check macros for the host tests.

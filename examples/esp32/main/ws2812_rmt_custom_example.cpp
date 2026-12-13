@@ -2,7 +2,7 @@
  * @file ws2812_rmt_custom_example.cpp
  * @brief A part with its own timing: `Variant::Custom`, a declared window set and an RGBW colour
  * order.
- * @copyright Copyright (c) 2026 The driver-ws2812-rmt authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * The windows below are placeholders: copy the numbers of your part's datasheet, with the section.
  * `EnsureInitialized()` refuses a set the port's tick rate cannot meet (`TimingUnreachable`).

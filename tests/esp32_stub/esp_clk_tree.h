@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-ws2812-rmt authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file esp_clk_tree.h
  * @brief Host stand-in for the clock tree query: the source clock is a knob of the test.

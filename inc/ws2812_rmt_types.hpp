@@ -2,7 +2,7 @@
  * @file ws2812_rmt_types.hpp
  * @brief Public types of the WS2812_RMT driver: errors, `Result<T>`, colours, the timing profile of
  * every supported part, `Waveform` and `Config`.
- * @copyright Copyright (c) 2026 The driver-ws2812-rmt authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * @details
  * The parts are single-wire addressable LEDs (WS2812 and WS2812B in every published timing

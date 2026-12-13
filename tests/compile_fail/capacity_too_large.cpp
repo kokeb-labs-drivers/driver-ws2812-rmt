@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-ws2812-rmt authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file capacity_too_large.cpp
  * @brief Must NOT compile: the frame arithmetic is proved only up to `kMaxPixels`.

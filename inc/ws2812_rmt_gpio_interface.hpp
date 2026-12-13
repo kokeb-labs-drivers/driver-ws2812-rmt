@@ -3,7 +3,7 @@
  * @brief The port of the WS2812_RMT driver: the CRTP base, its pin enums and the `Ws2812RmtPort`
  * concept. The part is driven by a timed bit stream (`bus: [pio]`), and the port is the only place
  * that touches an MCU peripheral (on ESP32 the RMT transmitter).
- * @copyright Copyright (c) 2026 The driver-ws2812-rmt authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * @details
  * The driver builds the byte stream and resolves the waveform; the port sends it. Derive your class

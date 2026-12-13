@@ -1,7 +1,7 @@
 /**
  * @file ws2812_rmt.hpp
  * @brief WS2812_RMT driver: the one header to include.
- * @copyright Copyright (c) 2026 The driver-ws2812-rmt authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * @details
  * `ws2812_rmt::Ws2812Rmt<Port, PixelCapacity>` drives a strip of single-wire addressable LEDs

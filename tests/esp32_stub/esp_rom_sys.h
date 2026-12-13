@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-ws2812-rmt authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file esp_rom_sys.h
  * @brief Host stand-in for the ROM busy wait: every wait is recorded.

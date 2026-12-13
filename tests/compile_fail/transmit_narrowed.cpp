@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-ws2812-rmt authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file transmit_narrowed.cpp
  * @brief Must NOT compile: a Transmit hook whose timeout parameter is narrower than `uint32_t`

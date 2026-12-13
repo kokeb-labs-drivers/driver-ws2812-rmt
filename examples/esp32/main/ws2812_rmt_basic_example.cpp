@@ -2,7 +2,7 @@
  * @file ws2812_rmt_basic_example.cpp
  * @brief Start the strip from the menuconfig values, show red, then a rainbow that moves one step
  * every 20 ms (a full turn in about 5 s).
- * @copyright Copyright (c) 2026 The driver-ws2812-rmt authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  */
 #include <cstdint>
 

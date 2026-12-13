@@ -3,7 +3,7 @@
  * @brief The strips of the ESP32 examples and their start-up sequences, declared once so that the
  * host tests run the same start-up as `app_main()` (tests/esp32_stub/esp32_basic_test.cpp,
  * tests/esp32_stub/esp32_custom_test.cpp, tests/esp32_stub/esp32_h2_test.cpp).
- * @copyright Copyright (c) 2026 The driver-ws2812-rmt authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  */
 #ifndef WS2812_RMT_ESP32_EXAMPLES_HPP
 #define WS2812_RMT_ESP32_EXAMPLES_HPP

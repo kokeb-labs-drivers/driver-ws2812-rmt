@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-ws2812-rmt authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file esp32_rig.hpp
  * @brief Fresh stand-in state for one test case of the ESP32 port and examples.

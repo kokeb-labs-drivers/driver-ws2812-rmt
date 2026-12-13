@@ -1,7 +1,7 @@
 /**
  * @file ws2812_rmt_detail.hpp
  * @brief Compile-time helpers of the WS2812_RMT driver: exact hook matching and enumeration checks.
- * @copyright Copyright (c) 2026 The driver-ws2812-rmt authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * @details
  * Everything here is `constexpr` or used only in unevaluated operands, so it adds no code to the

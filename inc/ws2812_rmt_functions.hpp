@@ -2,7 +2,7 @@
  * @file ws2812_rmt_functions.hpp
  * @brief The pure functions of the WS2812_RMT driver: colour scaling, gamma,
  * pixel encoding, the waveform resolver, frame arithmetic and `Validate()`.
- * @copyright Copyright (c) 2026 The driver-ws2812-rmt authors.
+ * @copyright Copyright (c) 2026 Kokeb Labs.
  * SPDX-License-Identifier: MIT
  *
  * @details
