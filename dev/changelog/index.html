@@ -1057,10 +1057,16 @@ affected API.</p>
   in this driver is verified on a chip.</li>
 </ul>
 <h3 id="changed">Changed<a class="headerlink" href="#changed" title="Permanent link">&para;</a></h3>
-<p>Review fixes made before the first release.</p>
 <ul>
-<li>A failed <code>Transmit()</code> now makes the driver wait one full reset (<code>DelayUs</code>, line low) before the next <code>Show()</code> or
-  <code>TraceWire()</code>, so a frame cut half-way is never continued. <code>DelayUs()</code> is a required port hook.</li>
+<li>
+<p><strong>plan-driver skill: the driver stands on its own.</strong> The plan no longer surveys kb-core or proposes
+  concepts to it; section 5 lists what the driver asks of its own port and board instead.
+Review fixes made before the first release.</p>
+</li>
+<li>
+<p>A failed <code>Transmit()</code> now makes the driver wait one full reset (<code>DelayUs</code>, line low) before the next <code>Show()</code> or
+  <code>TraceWire()</code>, so a frame cut half-way is never continued. <code>DelayUs()</code> is a required port hook.</p>
+</li>
 <li><code>Show()</code> and <code>TraceWire()</code> return the new <code>Error::NotPowered</code> (17) after <code>PowerOff()</code>, even when the pin write failed.</li>
 <li>The longest low inside a frame is derived from the smallest latch time of the documents of a variant (<code>PreV5</code> 50 us,
   <code>Sk6812</code> 50 us, 20 us for the later SK6812 sheets), with a 10 percent margin, instead of one 50 us figure.</li>
