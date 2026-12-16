@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-ws2812-rmt authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file hook_not_noexcept.cpp
  * @brief Must NOT compile: a Transmit hook that is not noexcept breaks the port contract, so the

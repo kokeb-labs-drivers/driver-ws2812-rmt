@@ -1,7 +1,7 @@
 /**
  * @file ws2812_rmt.ipp
  * @brief WS2812_RMT driver implementation, included by `ws2812_rmt.hpp`.
- * @copyright Copyright (c) 2026 The driver-ws2812-rmt authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  */
 #ifndef WS2812_RMT_IPP
 #define WS2812_RMT_IPP

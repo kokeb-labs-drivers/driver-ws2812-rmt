@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-ws2812-rmt authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file colour.cpp
  * @brief The Colour page's examples, compiled by the host build (never run).

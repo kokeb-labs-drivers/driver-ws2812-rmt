@@ -2,7 +2,7 @@
 /**
  * @file ws2812_rmt_gamma.hpp
  * @brief The gamma 2.2 table of the WS2812_RMT driver, written by tools/gen_gamma.py.
- * @copyright Copyright (c) 2026 The driver-ws2812-rmt authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * @details
  * `kGamma22[v]` is `round(255 * (v / 255) ^ 2.2)` with halves rounded up. Gamma is not a feature of

@@ -1,7 +1,7 @@
 /**
  * @file ws2812_rmt_kconfig.hpp
  * @brief Optional ESP-IDF layer: a `Config` built from the `CONFIG_WS2812_RMT_*` Kconfig options.
- * @copyright Copyright (c) 2026 The driver-ws2812-rmt authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * Include it only where menuconfig should choose the defaults; without Kconfig `KconfigDefaults()`
  * equals `Config::Default()`. One configuration per program: every translation unit of one program

@@ -2,7 +2,7 @@
  * @file esp32_ws2812_rmt_port.hpp
  * @brief ESP-IDF port for the WS2812_RMT driver: the RMT transmitter with a bytes encoder, an
  * optional GPIO for the strip supply, `esp_rom_delay_us()` and `ESP_LOG`.
- * @copyright Copyright (c) 2026 The driver-ws2812-rmt authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * Not verified on hardware. CI builds it with ESP-IDF, and the host tests build it and the
  * examples' start-up against stand-ins of the ESP-IDF headers (tests/esp32_stub/); the bench steps

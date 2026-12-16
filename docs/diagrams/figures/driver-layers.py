@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-# Copyright (c) 2026 The driver-ws2812-rmt authors
+# Copyright (c) 2026 Kokeb Labs
 
 """The layers of the library: your application, the hardware-agnostic core, the port contract, your port.
 
