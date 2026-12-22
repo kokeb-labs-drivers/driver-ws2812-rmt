@@ -1036,15 +1036,15 @@ holds platform code.</p>
 <tbody>
 <tr>
 <td>Host (Linux, macOS, Windows)</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-ws2812-rmt/blob/ea7b79a9cd7a02bad69f918b4fd1220c9ec64c3f/examples/host/host_ws2812_rmt_port.hpp"><code>examples/host/host_ws2812_rmt_port.hpp</code></a> (simulated strip)</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-ws2812-rmt/blob/ea7b79a9cd7a02bad69f918b4fd1220c9ec64c3f/examples/host/README.md"><code>examples/host/</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-ws2812-rmt/blob/c0df3c3e2b0937ace9ac6186463dcef605aa67d6/examples/host/host_ws2812_rmt_port.hpp"><code>examples/host/host_ws2812_rmt_port.hpp</code></a> (simulated strip)</td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-ws2812-rmt/blob/c0df3c3e2b0937ace9ac6186463dcef605aa67d6/examples/host/README.md"><code>examples/host/</code></a></td>
 <td>Plain CMake</td>
 <td>yes, run as a test</td>
 </tr>
 <tr>
 <td>ESP32 (ESP-IDF, RMT)</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-ws2812-rmt/blob/ea7b79a9cd7a02bad69f918b4fd1220c9ec64c3f/examples/esp32/main/esp32_ws2812_rmt_port.hpp"><code>examples/esp32/main/esp32_ws2812_rmt_port.hpp</code></a></td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-ws2812-rmt/blob/ea7b79a9cd7a02bad69f918b4fd1220c9ec64c3f/examples/esp32/README.md"><code>examples/esp32/</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-ws2812-rmt/blob/c0df3c3e2b0937ace9ac6186463dcef605aa67d6/examples/esp32/main/esp32_ws2812_rmt_port.hpp"><code>examples/esp32/main/esp32_ws2812_rmt_port.hpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-ws2812-rmt/blob/c0df3c3e2b0937ace9ac6186463dcef605aa67d6/examples/esp32/README.md"><code>examples/esp32/</code></a></td>
 <td>Root <code>CMakeLists.txt</code> under <code>ESP_PLATFORM</code> (component)</td>
 <td>yes</td>
 </tr>
@@ -1063,7 +1063,7 @@ repository as a component (a repository scaffolded without the ESP32 platform ad
 template when it needs it). Zephyr modules, Arduino library manifests and PlatformIO manifests are added only when a
 product needs them, and an example is added only together with a CI job that builds it.</p>
 <h2 id="add-a-platform">Add a platform<a class="headerlink" href="#add-a-platform" title="Permanent link">&para;</a></h2>
-<p>The <a href="https://github.com/kokeb-labs-drivers/driver-ws2812-rmt/blob/ea7b79a9cd7a02bad69f918b4fd1220c9ec64c3f/.claude/skills/add-port/SKILL.md"><code>add-port</code> skill</a> has
+<p>The <a href="https://github.com/kokeb-labs-drivers/driver-ws2812-rmt/blob/c0df3c3e2b0937ace9ac6186463dcef605aa67d6/.claude/skills/add-port/SKILL.md"><code>add-port</code> skill</a> has
 the details per MCU. In short:</p>
 <ol>
 <li>Create <code>examples/&lt;platform&gt;/</code> with the port (<code>&lt;platform&gt;_ws2812_rmt_port.hpp</code>), a small example program and a

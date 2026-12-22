@@ -1001,7 +1001,7 @@
 <details class="kb-figure-desc">
 <summary>Figure description and sources</summary>
 <p>Top to bottom, each arrow is a call. Your application calls one object, whose public calls are listed from the umbrella header in inc/. The core turns each call into register reads and writes and hands them to the port contract (the CRTP base in inc/*_interface.hpp), which forwards them, at compile time, to the hooks of the port class you write; your port moves the bytes on the bus. The notes on the right say which layers stay the same on every MCU and which one you write. A library without a port contract has only the first two layers.</p>
-<p>Drawn from: <a href="https://github.com/kokeb-labs-drivers/driver-ws2812-rmt/blob/ea7b79a9cd7a02bad69f918b4fd1220c9ec64c3f/inc/ws2812_rmt.hpp"><code>inc/ws2812_rmt.hpp</code></a> <code>public calls</code>; <a href="https://github.com/kokeb-labs-drivers/driver-ws2812-rmt/blob/ea7b79a9cd7a02bad69f918b4fd1220c9ec64c3f/inc/ws2812_rmt_gpio_interface.hpp"><code>inc/ws2812_rmt_gpio_interface.hpp</code></a> <code>GpioInterface</code>; figure module <a href="https://github.com/kokeb-labs-drivers/driver-ws2812-rmt/blob/ea7b79a9cd7a02bad69f918b4fd1220c9ec64c3f/docs/diagrams/figures/driver-layers.py"><code>docs/diagrams/figures/driver-layers.py</code></a>.</p>
+<p>Drawn from: <a href="https://github.com/kokeb-labs-drivers/driver-ws2812-rmt/blob/c0df3c3e2b0937ace9ac6186463dcef605aa67d6/inc/ws2812_rmt.hpp"><code>inc/ws2812_rmt.hpp</code></a> <code>public calls</code>; <a href="https://github.com/kokeb-labs-drivers/driver-ws2812-rmt/blob/c0df3c3e2b0937ace9ac6186463dcef605aa67d6/inc/ws2812_rmt_gpio_interface.hpp"><code>inc/ws2812_rmt_gpio_interface.hpp</code></a> <code>GpioInterface</code>; figure module <a href="https://github.com/kokeb-labs-drivers/driver-ws2812-rmt/blob/c0df3c3e2b0937ace9ac6186463dcef605aa67d6/docs/diagrams/figures/driver-layers.py"><code>docs/diagrams/figures/driver-layers.py</code></a>.</p>
 </details>
 <table>
 <thead>
@@ -1014,22 +1014,22 @@
 <tbody>
 <tr>
 <td>Core</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-ws2812-rmt/blob/ea7b79a9cd7a02bad69f918b4fd1220c9ec64c3f/inc/ws2812_rmt.hpp"><code>inc/ws2812_rmt.hpp</code></a>, <a href="https://github.com/kokeb-labs-drivers/driver-ws2812-rmt/blob/ea7b79a9cd7a02bad69f918b4fd1220c9ec64c3f/src/ws2812_rmt.ipp"><code>src/ws2812_rmt.ipp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-ws2812-rmt/blob/c0df3c3e2b0937ace9ac6186463dcef605aa67d6/inc/ws2812_rmt.hpp"><code>inc/ws2812_rmt.hpp</code></a>, <a href="https://github.com/kokeb-labs-drivers/driver-ws2812-rmt/blob/c0df3c3e2b0937ace9ac6186463dcef605aa67d6/src/ws2812_rmt.ipp"><code>src/ws2812_rmt.ipp</code></a></td>
 <td>Lifecycle, the pixel and wire buffers, <code>Show()</code>, power</td>
 </tr>
 <tr>
 <td>Pure functions</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-ws2812-rmt/blob/ea7b79a9cd7a02bad69f918b4fd1220c9ec64c3f/inc/ws2812_rmt_functions.hpp"><code>inc/ws2812_rmt_functions.hpp</code></a>, <a href="https://github.com/kokeb-labs-drivers/driver-ws2812-rmt/blob/ea7b79a9cd7a02bad69f918b4fd1220c9ec64c3f/inc/ws2812_rmt_gamma.hpp"><code>inc/ws2812_rmt_gamma.hpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-ws2812-rmt/blob/c0df3c3e2b0937ace9ac6186463dcef605aa67d6/inc/ws2812_rmt_functions.hpp"><code>inc/ws2812_rmt_functions.hpp</code></a>, <a href="https://github.com/kokeb-labs-drivers/driver-ws2812-rmt/blob/c0df3c3e2b0937ace9ac6186463dcef605aa67d6/inc/ws2812_rmt_gamma.hpp"><code>inc/ws2812_rmt_gamma.hpp</code></a></td>
 <td>Waveform resolution, encoding, frame time, <code>Validate()</code>, the gamma table</td>
 </tr>
 <tr>
 <td>Types</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-ws2812-rmt/blob/ea7b79a9cd7a02bad69f918b4fd1220c9ec64c3f/inc/ws2812_rmt_types.hpp"><code>inc/ws2812_rmt_types.hpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-ws2812-rmt/blob/c0df3c3e2b0937ace9ac6186463dcef605aa67d6/inc/ws2812_rmt_types.hpp"><code>inc/ws2812_rmt_types.hpp</code></a></td>
 <td><code>Error</code>, <code>Result&lt;T&gt;</code>, <code>Colour</code>, <code>Timing</code>, the profile table, <code>Waveform</code>, <code>Config</code></td>
 </tr>
 <tr>
 <td>Port contract</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-ws2812-rmt/blob/ea7b79a9cd7a02bad69f918b4fd1220c9ec64c3f/inc/ws2812_rmt_gpio_interface.hpp"><code>inc/ws2812_rmt_gpio_interface.hpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-ws2812-rmt/blob/c0df3c3e2b0937ace9ac6186463dcef605aa67d6/inc/ws2812_rmt_gpio_interface.hpp"><code>inc/ws2812_rmt_gpio_interface.hpp</code></a></td>
 <td>The CRTP base, <code>CtrlPin</code>, <code>GpioSignal</code>, the <code>Ws2812RmtPort</code> concept</td>
 </tr>
 <tr>
@@ -1051,6 +1051,17 @@ check each against an independent oracle and a fixed configuration can be proved
 </ol>
 <p>The waveform is resolved once, at <code>EnsureInitialized()</code>, from the windows and the tick rate. It is not recomputed
 per frame, and it is not changed by anything the caller can set after that.</p>
+<p>The same call as a figure, from your code to the strip:</p>
+<figure class="kb-figure">
+<img src="../diagrams/one-call-through-the-layers.svg#only-light" alt="One call through the layers: your code sets pixels and calls Show(), the core encodes the frame and hands the bytes and the waveform to your port, which sends them and reports back." width="643" height="535" loading="lazy"><img src="../diagrams/one-call-through-the-layers.dark.svg#only-dark" alt="One call through the layers: your code sets pixels and calls Show(), the core encodes the frame and hands the bytes and the waveform to your port, which sends them and reports back." width="643" height="535" loading="lazy">
+<figcaption>One frame through the layers</figcaption>
+</figure>
+
+<details class="kb-figure-desc">
+<summary>Figure description and sources</summary>
+<p>Participants, left to right: Your code, Ws2812Rmt<Port, N> and Your port. The steps run from top to bottom. Your code sends SetPixel(index, colour) to Ws2812Rmt<Port, N>. A note over Your code and Ws2812Rmt<Port, N> says: stores the colour; no I/O. Your code sends Show() to Ws2812Rmt<Port, N>. Ws2812Rmt<Port, N> sends encode the frame to itself. Ws2812Rmt<Port, N> sends Transmit(bytes, waveform, timeout) to Your port. A note over Ws2812Rmt<Port, N> and Your port says: sends the bit stream, then the reset low. Your port returns true to Ws2812Rmt<Port, N>. Ws2812Rmt<Port, N> returns Result<void>{Ok} to Your code.</p>
+<p>Drawn from: <a href="../model/one-call-through-the-layers.seq.yml"><code>docs/model/one-call-through-the-layers.seq.yml</code></a>; <a href="https://github.com/kokeb-labs-drivers/driver-ws2812-rmt/blob/c0df3c3e2b0937ace9ac6186463dcef605aa67d6/src/ws2812_rmt.ipp"><code>src/ws2812_rmt.ipp</code></a>.</p>
+</details>
 <h2 id="why-a-capacity-template-argument">Why a capacity template argument<a class="headerlink" href="#why-a-capacity-template-argument" title="Permanent link">&para;</a></h2>
 <p>The driver owns its buffers (no heap, no caller-owned span that could dangle, handbook KB-CPP20-044), so the capacity
 is a template argument. A smaller <code>Config::pixel_count</code> uses part of it. One object serves one strip.</p>

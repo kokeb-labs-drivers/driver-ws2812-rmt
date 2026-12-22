@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="643" height="535" viewBox="0 0 643 535" role="img" aria-labelledby="one-call-through-the-layers-title one-call-through-the-layers-desc" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<title id="one-call-through-the-layers-title">One frame through the layers</title>
+<desc id="one-call-through-the-layers-desc">One call through the layers: your code sets pixels and calls Show(), the core encodes the frame and hands the bytes and the waveform to your port, which sends them and reports back.</desc>
+<defs><marker id="one-call-through-the-layers-arrow-rail" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6C7889"/></marker></defs>
+<rect x="0.5" y="0.5" width="642" height="534" rx="16" fill="#0E131A" stroke="#283241"/>
+<text x="32" y="54.8" font-size="26" font-weight="700" fill="#E8EDF3">One frame through the layers</text>
+<rect x="32" y="70.8" width="579" height="1" fill="#252F3C"/>
+<path d="M105 144.8 L105 538.8" fill="none" stroke="#6C7889" stroke-width="1.2" stroke-dasharray="5 5"/>
+<path d="M291.3 144.8 L291.3 538.8" fill="none" stroke="#6C7889" stroke-width="1.2" stroke-dasharray="5 5"/>
+<path d="M538 144.8 L538 538.8" fill="none" stroke="#6C7889" stroke-width="1.2" stroke-dasharray="5 5"/>
+<path d="M109 180.8 L287.3 180.8" fill="none" stroke="#6C7889" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#one-call-through-the-layers-arrow-rail)"/>
+<path d="M109 276.8 L287.3 276.8" fill="none" stroke="#6C7889" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#one-call-through-the-layers-arrow-rail)"/>
+<path d="M295.3 312.8 L317.3 312.8 Q325.3 312.8 325.3 320.8 L325.3 320.8 Q325.3 328.8 317.3 328.8 L295.3 328.8" fill="none" stroke="#6C7889" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#one-call-through-the-layers-arrow-rail)"/>
+<path d="M295.3 364.8 L534 364.8" fill="none" stroke="#6C7889" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#one-call-through-the-layers-arrow-rail)"/>
+<path d="M534 460.8 L295.3 460.8" fill="none" stroke="#6C7889" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" marker-end="url(#one-call-through-the-layers-arrow-rail)"/>
+<path d="M287.3 504.8 L109 504.8" fill="none" stroke="#6C7889" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" marker-end="url(#one-call-through-the-layers-arrow-rail)"/>
+<rect x="40" y="88.8" width="130" height="52" rx="10" fill="#2E1533" stroke="#F0ABFC" stroke-width="1.4"/>
+<rect x="40" y="96.8" width="4" height="36" rx="2" fill="#F0ABFC"/>
+<rect x="186" y="88.8" width="210.5" height="52" rx="10" fill="#11281A" stroke="#4ADE80" stroke-width="1.4"/>
+<rect x="186" y="96.8" width="4" height="36" rx="2" fill="#4ADE80"/>
+<rect x="473" y="88.8" width="130" height="52" rx="10" fill="#0F2A28" stroke="#2BB3A3" stroke-width="1.4"/>
+<rect x="473" y="96.8" width="4" height="36" rx="2" fill="#2BB3A3"/>
+<rect x="35" y="208.8" width="326.3" height="41" rx="10" fill="#2C2310" stroke="#6A5220" stroke-width="1"/>
+<rect x="221.3" y="392.8" width="386.7" height="41" rx="10" fill="#2C2310" stroke="#6A5220" stroke-width="1"/>
+<text x="108" y="119.3" font-size="15" font-weight="700" text-anchor="middle" fill="#F5D0FE">Your code</text>
+<text x="294.3" y="119.3" font-size="15" font-weight="700" text-anchor="middle" fill="#BBF7D0">Ws2812Rmt&lt;Port, N&gt;</text>
+<text x="541" y="119.3" font-size="15" font-weight="700" text-anchor="middle" fill="#A7F3E6">Your port</text>
+<rect x="123.4" y="156.8" width="149.5" height="20" rx="10" fill="#0E131A"/>
+<text x="198.1" y="171.1" font-size="12" font-weight="500" text-anchor="middle" fill="#9AA6B5">SetPixel(index, colour)</text>
+<text x="49" y="233.9" font-size="13" fill="#FDE68A">stores the colour; no I/O</text>
+<rect x="170.4" y="252.8" width="55.5" height="20" rx="10" fill="#0E131A"/>
+<text x="198.1" y="267.1" font-size="12" font-weight="500" text-anchor="middle" fill="#9AA6B5">Show()</text>
+<rect x="329.3" y="310.8" width="119.5" height="20" rx="10" fill="#0E131A"/>
+<text x="389" y="325.1" font-size="12" font-weight="500" text-anchor="middle" fill="#9AA6B5">encode the frame</text>
+<rect x="299.3" y="340.8" width="230.7" height="20" rx="10" fill="#0E131A"/>
+<text x="414.6" y="355.1" font-size="12" font-weight="500" text-anchor="middle" fill="#9AA6B5">Transmit(bytes, waveform, timeout)</text>
+<text x="235.3" y="417.9" font-size="13" fill="#FDE68A">sends the bit stream, then the reset low</text>
+<rect x="396.4" y="436.8" width="36.4" height="20" rx="10" fill="#0E131A"/>
+<text x="414.6" y="451.1" font-size="12" font-weight="500" text-anchor="middle" fill="#9AA6B5">true</text>
+<rect x="137.7" y="480.8" width="120.9" height="20" rx="10" fill="#0E131A"/>
+<text x="198.1" y="495.1" font-size="12" font-weight="500" text-anchor="middle" fill="#9AA6B5">Result&lt;void&gt;{Ok}</text>
+</svg>
