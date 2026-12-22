@@ -167,6 +167,24 @@
       "inc/ws2812_rmt_gpio_interface.hpp:GpioInterface"
     ]
   },
+  "one-call-through-the-layers": {
+    "title": "One frame through the layers",
+    "alt": "One call through the layers: your code sets pixels and calls Show(), the core encodes the frame and hands the bytes and the waveform to your port, which sends them and reports back.",
+    "description": "Participants, left to right: Your code, Ws2812Rmt<Port, N> and Your port. The steps run from top to bottom. Your code sends SetPixel(index, colour) to Ws2812Rmt<Port, N>. A note over Your code and Ws2812Rmt<Port, N> says: stores the colour; no I/O. Your code sends Show() to Ws2812Rmt<Port, N>. Ws2812Rmt<Port, N> sends encode the frame to itself. Ws2812Rmt<Port, N> sends Transmit(bytes, waveform, timeout) to Your port. A note over Ws2812Rmt<Port, N> and Your port says: sends the bit stream, then the reset low. Your port returns true to Ws2812Rmt<Port, N>. Ws2812Rmt<Port, N> returns Result<void>{Ok} to Your code.",
+    "profile": "detail",
+    "width": 643,
+    "source": "docs/model/one-call-through-the-layers.seq.yml",
+    "sources": [
+      "docs/model/one-call-through-the-layers.seq.yml",
+      "src/ws2812_rmt.ipp"
+    ],
+    "kind": "seq",
+    "palette": 2,
+    "print": "landscape",
+    "adaptive": true,
+    "twin": false,
+    "font": ""
+  },
   "single-wire-chain": {
     "title": "Pixels in a chain",
     "alt": "Chain of WS2812B pixels on one data wire: the MCU drives DIN of the first pixel, each DOUT drives the next DIN, and every pixel shares the VDD and VSS supply rails.",

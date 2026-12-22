@@ -270,6 +270,24 @@ Drawn from:
 - `public calls` in [`inc/ws2812_rmt.hpp`](../../inc/ws2812_rmt.hpp)
 - `GpioInterface` in [`inc/ws2812_rmt_gpio_interface.hpp`](../../inc/ws2812_rmt_gpio_interface.hpp)
 
+## One frame through the layers
+
+<!-- figure: one-call-through-the-layers -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="one-call-through-the-layers.dark.svg">
+  <img src="one-call-through-the-layers.svg"
+    alt="One call through the layers: your code sets pixels and calls Show(), the core encodes the frame and
+    hands the bytes and the waveform to your port, which sends them and reports back.">
+</picture>
+<!-- /figure -->
+
+Hardware description: [`docs/model/one-call-through-the-layers.seq.yml`](../model/one-call-through-the-layers.seq.yml)
+
+Drawn from:
+
+- [`docs/model/one-call-through-the-layers.seq.yml`](../model/one-call-through-the-layers.seq.yml)
+- [`src/ws2812_rmt.ipp`](../../src/ws2812_rmt.ipp)
+
 ## Pixels in a chain
 
 <!-- figure: single-wire-chain -->
