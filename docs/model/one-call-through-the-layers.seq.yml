@@ -17,7 +17,6 @@ reads: >-
 print: landscape
 sources:
   - src/ws2812_rmt.ipp
-  - docs/architecture.md
 participants:
   - {id: app, label: "Your code", tone: magenta}
   - {id: core, label: "Ws2812Rmt<Port, N>", tone: green}

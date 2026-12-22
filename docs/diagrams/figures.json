@@ -175,7 +175,6 @@
     "width": 643,
     "source": "docs/model/one-call-through-the-layers.seq.yml",
     "sources": [
-      "docs/architecture.md",
       "docs/model/one-call-through-the-layers.seq.yml",
       "src/ws2812_rmt.ipp"
     ],

@@ -285,7 +285,6 @@ Hardware description: [`docs/model/one-call-through-the-layers.seq.yml`](../mode
 
 Drawn from:
 
-- [`docs/architecture.md`](../../docs/architecture.md)
 - [`docs/model/one-call-through-the-layers.seq.yml`](../model/one-call-through-the-layers.seq.yml)
 - [`src/ws2812_rmt.ipp`](../../src/ws2812_rmt.ipp)
 
