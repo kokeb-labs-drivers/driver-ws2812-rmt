@@ -1,0 +1,33 @@
+---
+# Model of the figure 'one-call-through-the-layers'. Edit this file; `kokeb-docs figures` draws it. Never edit the SVGs.
+# Drawn from src/ws2812_rmt.ipp: SetPixel(), Show() and send(), and docs/architecture.md "One call, in order".
+kind: seq
+id: one-call-through-the-layers
+title: "One frame through the layers"
+alt: >-
+  One call through the layers: your code sets pixels and calls Show(), the core encodes the frame and hands the bytes
+  and the waveform to your port, which sends them and reports back.
+reads: >-
+  Participants, left to right: Your code, Ws2812Rmt<Port, N> and Your port. The steps run from top to bottom. Your
+  code sends SetPixel(index, colour) to Ws2812Rmt<Port, N>. A note over Your code and Ws2812Rmt<Port, N> says: stores
+  the colour; no I/O. Your code sends Show() to Ws2812Rmt<Port, N>. Ws2812Rmt<Port, N> sends encode the frame to
+  itself. Ws2812Rmt<Port, N> sends Transmit(bytes, waveform, timeout) to Your port. A note over Ws2812Rmt<Port, N> and
+  Your port says: sends the bit stream, then the reset low. Your port returns true to Ws2812Rmt<Port, N>.
+  Ws2812Rmt<Port, N> returns Result<void>{Ok} to Your code.
+print: landscape
+sources:
+  - src/ws2812_rmt.ipp
+  - docs/architecture.md
+participants:
+  - {id: app, label: "Your code", tone: magenta}
+  - {id: core, label: "Ws2812Rmt<Port, N>", tone: green}
+  - {id: port, label: "Your port", tone: teal}
+steps:
+  - {from: app, to: core, label: "SetPixel(index, colour)"}
+  - {note: "stores the colour; no I/O", over: [app, core]}
+  - {from: app, to: core, label: "Show()"}
+  - {from: core, to: core, label: "encode the frame"}
+  - {from: core, to: port, label: "Transmit(bytes, waveform, timeout)"}
+  - {note: "sends the bit stream, then the reset low", over: [core, port]}
+  - {from: port, to: core, label: "true", return: true}
+  - {from: core, to: app, label: "Result<void>{Ok}", return: true}
