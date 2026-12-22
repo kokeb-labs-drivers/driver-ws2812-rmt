@@ -34,6 +34,17 @@ check each against an independent oracle and a fixed configuration can be proved
 The waveform is resolved once, at `EnsureInitialized()`, from the windows and the tick rate. It is not recomputed
 per frame, and it is not changed by anything the caller can set after that.
 
+The same call as a figure, from your code to the strip:
+
+<!-- figure: one-call-through-the-layers -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="diagrams/one-call-through-the-layers.dark.svg">
+  <img src="diagrams/one-call-through-the-layers.svg"
+    alt="One call through the layers: your code sets pixels and calls Show(), the core encodes the frame and
+    hands the bytes and the waveform to your port, which sends them and reports back.">
+</picture>
+<!-- /figure -->
+
 ## Why a capacity template argument
 
 The driver owns its buffers (no heap, no caller-owned span that could dangle, handbook KB-CPP20-044), so the capacity
