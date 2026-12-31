@@ -6,6 +6,11 @@ version bump (a minor bump before 1.0).
 
 ## [Unreleased]
 
+### Breaking
+
+- A `GpioSet()` or `Log()` hook with the wrong parameters is a compile error. It was taken for a missing hook and
+  never called. A port with such a member under a hook's name must correct its signature or rename it.
+
 ### Added
 
 - WS2812_RMT driver, first version: the pixel and wire buffers of a strip with a fixed capacity, the byte encoder
