@@ -16,7 +16,7 @@
         <link rel="prev" href="../datasheet/">
       
       
-        <link rel="next" href="../diagrams/">
+        <link rel="next" href="../verification/">
       
       
         
@@ -641,6 +641,8 @@
         
       
         
+      
+        
           
         
       
@@ -867,6 +869,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#requirements-and-their-tests" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Requirements and their tests
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#fuzz-tests" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -914,6 +927,34 @@
   
 </nav>
       
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../verification/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Verification
+  
+
+    
+  </span>
+  
+  
+
+      </a>
     </li>
   
 
@@ -1050,6 +1091,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#requirements-and-their-tests" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Requirements and their tests
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#fuzz-tests" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1136,63 +1188,63 @@ builds, static analysis and measured quality gates, on every pull request.</p>
 </thead>
 <tbody>
 <tr>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-ws2812-rmt/blob/9eb9b92c10d70a1f8b6bc6813b3c94fe50072db7/tests/test_waveform.cpp"><code>tests/test_waveform.cpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-ws2812-rmt/blob/8de9a69e9cc177c0e5f396ffec20ce6b81858141/tests/test_waveform.cpp"><code>tests/test_waveform.cpp</code></a></td>
 <td><code>ResolveWaveform()</code> at known rates, the edges of every window, the period, reset and gap-limit rules, <code>ResolveRmtRate()</code> (the divider arithmetic of the ESP32 port), a sweep of hostile rates</td>
 </tr>
 <tr>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-ws2812-rmt/blob/9eb9b92c10d70a1f8b6bc6813b3c94fe50072db7/tests/test_timing_models.cpp"><code>tests/test_timing_models.cpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-ws2812-rmt/blob/8de9a69e9cc177c0e5f396ffec20ce6b81858141/tests/test_timing_models.cpp"><code>tests/test_timing_models.cpp</code></a></td>
 <td>Every profile equals the intersection of its documents; the nominals lie inside every document; two WS2812B generations share no waveform; default orders</td>
 </tr>
 <tr>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-ws2812-rmt/blob/9eb9b92c10d70a1f8b6bc6813b3c94fe50072db7/tests/test_model.cpp"><code>tests/test_model.cpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-ws2812-rmt/blob/8de9a69e9cc177c0e5f396ffec20ce6b81858141/tests/test_model.cpp"><code>tests/test_model.cpp</code></a></td>
 <td>The model itself: its decoding, its windows, its latch, with hand-made symbol streams</td>
 </tr>
 <tr>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-ws2812-rmt/blob/9eb9b92c10d70a1f8b6bc6813b3c94fe50072db7/tests/test_encode.cpp"><code>tests/test_encode.cpp</code></a>, <a href="https://github.com/kokeb-labs-drivers/driver-ws2812-rmt/blob/9eb9b92c10d70a1f8b6bc6813b3c94fe50072db7/tests/test_colour.cpp"><code>test_colour.cpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-ws2812-rmt/blob/8de9a69e9cc177c0e5f396ffec20ce6b81858141/tests/test_encode.cpp"><code>tests/test_encode.cpp</code></a>, <a href="https://github.com/kokeb-labs-drivers/driver-ws2812-rmt/blob/8de9a69e9cc177c0e5f396ffec20ce6b81858141/tests/test_colour.cpp"><code>test_colour.cpp</code></a></td>
 <td>Byte packing for every colour order, <code>Scale8</code> over all 65 536 pairs, gamma, white, wheel</td>
 </tr>
 <tr>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-ws2812-rmt/blob/9eb9b92c10d70a1f8b6bc6813b3c94fe50072db7/tests/test_frame.cpp"><code>tests/test_frame.cpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-ws2812-rmt/blob/8de9a69e9cc177c0e5f396ffec20ce6b81858141/tests/test_frame.cpp"><code>tests/test_frame.cpp</code></a></td>
 <td>Frame time, refresh rate, pixels per frame, the input-level function</td>
 </tr>
 <tr>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-ws2812-rmt/blob/9eb9b92c10d70a1f8b6bc6813b3c94fe50072db7/tests/test_chain.cpp"><code>tests/test_chain.cpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-ws2812-rmt/blob/8de9a69e9cc177c0e5f396ffec20ce6b81858141/tests/test_chain.cpp"><code>tests/test_chain.cpp</code></a></td>
 <td>End to end: every variant, every document, every order, strips of 1 to 1024 pixels, a tick-rate error of 1000 ppm</td>
 </tr>
 <tr>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-ws2812-rmt/blob/9eb9b92c10d70a1f8b6bc6813b3c94fe50072db7/tests/test_lifecycle.cpp"><code>tests/test_lifecycle.cpp</code></a>, <a href="https://github.com/kokeb-labs-drivers/driver-ws2812-rmt/blob/9eb9b92c10d70a1f8b6bc6813b3c94fe50072db7/tests/test_errors.cpp"><code>test_errors.cpp</code></a>, <a href="https://github.com/kokeb-labs-drivers/driver-ws2812-rmt/blob/9eb9b92c10d70a1f8b6bc6813b3c94fe50072db7/tests/test_bus_faults.cpp"><code>test_bus_faults.cpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-ws2812-rmt/blob/8de9a69e9cc177c0e5f396ffec20ce6b81858141/tests/test_lifecycle.cpp"><code>tests/test_lifecycle.cpp</code></a>, <a href="https://github.com/kokeb-labs-drivers/driver-ws2812-rmt/blob/8de9a69e9cc177c0e5f396ffec20ce6b81858141/tests/test_errors.cpp"><code>test_errors.cpp</code></a>, <a href="https://github.com/kokeb-labs-drivers/driver-ws2812-rmt/blob/8de9a69e9cc177c0e5f396ffec20ce6b81858141/tests/test_bus_faults.cpp"><code>test_bus_faults.cpp</code></a></td>
 <td>Start-up, every error value, failing and underrunning ports</td>
 </tr>
 <tr>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-ws2812-rmt/blob/9eb9b92c10d70a1f8b6bc6813b3c94fe50072db7/tests/test_edges.cpp"><code>tests/test_edges.cpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-ws2812-rmt/blob/8de9a69e9cc177c0e5f396ffec20ce6b81858141/tests/test_edges.cpp"><code>tests/test_edges.cpp</code></a></td>
 <td>The boundaries a one-edit change would move: the reset wait at a rate that is not whole megahertz, the rounded-up tick time, the longer bit code in the frame time, the exclusive in-frame cap, the recovery after a failed <code>PowerOff()</code></td>
 </tr>
 <tr>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-ws2812-rmt/blob/9eb9b92c10d70a1f8b6bc6813b3c94fe50072db7/tests/esp32_stub/esp32_basic_test.cpp"><code>tests/esp32_stub/</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-ws2812-rmt/blob/8de9a69e9cc177c0e5f396ffec20ce6b81858141/tests/esp32_stub/esp32_basic_test.cpp"><code>tests/esp32_stub/</code></a></td>
 <td>The ESP32 port and both examples over stand-ins of the ESP-IDF headers: each example's <code>Start()</code> with the default pins reaches a shown frame, the channel settings, encoder, waits and recovery, the ESP32-H2 default rate</td>
 </tr>
 <tr>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-ws2812-rmt/blob/9eb9b92c10d70a1f8b6bc6813b3c94fe50072db7/tests/test_kconfig.cpp"><code>tests/test_kconfig.cpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-ws2812-rmt/blob/8de9a69e9cc177c0e5f396ffec20ce6b81858141/tests/test_kconfig.cpp"><code>tests/test_kconfig.cpp</code></a></td>
 <td>The menuconfig values and their defaults</td>
 </tr>
 <tr>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-ws2812-rmt/blob/9eb9b92c10d70a1f8b6bc6813b3c94fe50072db7/tests/mock_ws2812_rmt.hpp"><code>tests/mock_ws2812_rmt.hpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-ws2812-rmt/blob/8de9a69e9cc177c0e5f396ffec20ce6b81858141/tests/mock_ws2812_rmt.hpp"><code>tests/mock_ws2812_rmt.hpp</code></a></td>
 <td>The model: the documents' windows, a pixel chain that latches, and the fake ports</td>
 </tr>
 <tr>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-ws2812-rmt/blob/9eb9b92c10d70a1f8b6bc6813b3c94fe50072db7/tests/fuzz/fuzz_ws2812_rmt.cpp"><code>tests/fuzz/</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-ws2812-rmt/blob/8de9a69e9cc177c0e5f396ffec20ce6b81858141/tests/fuzz/fuzz_ws2812_rmt.cpp"><code>tests/fuzz/</code></a></td>
 <td>The fuzz target; CTest replays its corpus (<code>ws2812_rmt_fuzz_ws2812_rmt_corpus</code>), see below</td>
 </tr>
 <tr>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-ws2812-rmt/blob/9eb9b92c10d70a1f8b6bc6813b3c94fe50072db7/tests/compile_fail/not_a_port.cpp"><code>tests/compile_fail/</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-ws2812-rmt/blob/8de9a69e9cc177c0e5f396ffec20ce6b81858141/tests/compile_fail/not_a_port.cpp"><code>tests/compile_fail/</code></a></td>
 <td>Ports and configurations that must not compile</td>
 </tr>
 <tr>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-ws2812-rmt/blob/9eb9b92c10d70a1f8b6bc6813b3c94fe50072db7/tests/docs/quickstart.cpp"><code>tests/docs/</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-ws2812-rmt/blob/8de9a69e9cc177c0e5f396ffec20ce6b81858141/tests/docs/quickstart.cpp"><code>tests/docs/</code></a></td>
 <td>Every code block of the site, compiled</td>
 </tr>
 <tr>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-ws2812-rmt/blob/9eb9b92c10d70a1f8b6bc6813b3c94fe50072db7/tests/check_install.cmake"><code>tests/check_install.cmake</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-ws2812-rmt/blob/8de9a69e9cc177c0e5f396ffec20ce6b81858141/tests/check_install.cmake"><code>tests/check_install.cmake</code></a></td>
 <td><code>find_package(ws2812_rmt)</code> from an installed package</td>
 </tr>
 </tbody>
@@ -1219,8 +1271,21 @@ intersection of its documents. The pixel chain decodes the half-symbols the port
 duration against the window, latches a frame when a low exceeds the reset, and reports pixels that received too few or
 too many bits. So a transcription error in either table, a waveform outside a window, or a missing reset fails a test,
 and green tests cannot come from one author's single reading of a datasheet.</p>
+<h2 id="requirements-and-their-tests">Requirements and their tests<a class="headerlink" href="#requirements-and-their-tests" title="Permanent link">&para;</a></h2>
+<p><strong>Requirements traced to host tests; not verified on hardware; not certified.</strong></p>
+<p><a href="../requirements.yml"><code>docs/requirements.yml</code></a> lists what the driver promises, one testable statement per entry with its
+source. Each entry is approved or proposed; the page says how many are approved. A test names the requirements it
+verifies in one comment line above it, and the code of a safety requirement names it too.
+<a href="../verification/">Verification</a> is generated from the two. After a change, run the generator from a
+<a href="https://github.com/kokeb-labs/ci-tools/blob/main/docs/ru-traceability.md">ci-tools</a> checkout:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>python3<span class="w"> </span>../ci-tools/tools/traceability/traceability.py<span class="w"> </span>write
+</span></code></pre></div>
+<p>When a requirement changes its meaning, raise its <code>version</code>; every tag must then name the new one, so each test is
+looked at again. Results never go into the repository: the <code>Traceability</code> job reads them from the host tests of the
+same run and keeps the matrix, per compiler, in the run's <code>traceability</code> artifact. The hardware column says "not run".
+The job only reports: a finding is a warning.</p>
 <h2 id="fuzz-tests">Fuzz tests<a class="headerlink" href="#fuzz-tests" title="Permanent link">&para;</a></h2>
-<p><a href="https://github.com/kokeb-labs-drivers/driver-ws2812-rmt/blob/9eb9b92c10d70a1f8b6bc6813b3c94fe50072db7/tests/fuzz/fuzz_ws2812_rmt.cpp"><code>tests/fuzz/fuzz_ws2812_rmt.cpp</code></a> lets libFuzzer choose a configuration (any
+<p><a href="https://github.com/kokeb-labs-drivers/driver-ws2812-rmt/blob/8de9a69e9cc177c0e5f396ffec20ce6b81858141/tests/fuzz/fuzz_ws2812_rmt.cpp"><code>tests/fuzz/fuzz_ws2812_rmt.cpp</code></a> lets libFuzzer choose a configuration (any
 variant, <code>Custom</code> with arbitrary windows, any order, brightness, gamma, reset), the port (any tick rate including 0 and
 2^32 - 1, failing hooks, with or without the optional hooks) and up to 48 driver calls. After every call it checks the
 driver's promises and aborts, naming the line, when one breaks:</p>
@@ -1241,20 +1306,20 @@ driver's promises and aborts, naming the line, when one breaks:</p>
   is <code>InvalidArgument</code> with nothing sent;</li>
 <li>every log line is a non-empty plain-text message.</li>
 </ul>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="c1"># libFuzzer needs Clang (on macOS, Homebrew's LLVM)</span>
-</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>cmake<span class="w"> </span>-S<span class="w"> </span>.<span class="w"> </span>-B<span class="w"> </span>build-fuzz<span class="w"> </span>-DCMAKE_CXX_COMPILER<span class="o">=</span>clang++<span class="w"> </span>-DWS2812_RMT_BUILD_TESTS<span class="o">=</span>ON<span class="w"> </span>-DWS2812_RMT_BUILD_FUZZERS<span class="o">=</span>ON
-</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>cmake<span class="w"> </span>--build<span class="w"> </span>build-fuzz<span class="w"> </span>--target<span class="w"> </span>fuzz_ws2812_rmt
-</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>./build-fuzz/tests/fuzz/fuzz_ws2812_rmt<span class="w"> </span>-max_total_time<span class="o">=</span><span class="m">120</span><span class="w"> </span>tests/fuzz/corpus/fuzz_ws2812_rmt
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="c1"># libFuzzer needs Clang (on macOS, Homebrew's LLVM)</span>
+</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>cmake<span class="w"> </span>-S<span class="w"> </span>.<span class="w"> </span>-B<span class="w"> </span>build-fuzz<span class="w"> </span>-DCMAKE_CXX_COMPILER<span class="o">=</span>clang++<span class="w"> </span>-DWS2812_RMT_BUILD_TESTS<span class="o">=</span>ON<span class="w"> </span>-DWS2812_RMT_BUILD_FUZZERS<span class="o">=</span>ON
+</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>cmake<span class="w"> </span>--build<span class="w"> </span>build-fuzz<span class="w"> </span>--target<span class="w"> </span>fuzz_ws2812_rmt
+</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a>./build-fuzz/tests/fuzz/fuzz_ws2812_rmt<span class="w"> </span>-max_total_time<span class="o">=</span><span class="m">120</span><span class="w"> </span>tests/fuzz/corpus/fuzz_ws2812_rmt
 </span></code></pre></div>
 <p>The same file also builds without libFuzzer as <code>fuzz_replay_fuzz_ws2812_rmt</code>, and CTest replays every input in
-<a href="https://github.com/kokeb-labs-drivers/driver-ws2812-rmt/tree/9eb9b92c10d70a1f8b6bc6813b3c94fe50072db7/tests/fuzz/corpus/fuzz_ws2812_rmt"><code>tests/fuzz/corpus/fuzz_ws2812_rmt/</code></a> on GCC and Clang
+<a href="https://github.com/kokeb-labs-drivers/driver-ws2812-rmt/tree/8de9a69e9cc177c0e5f396ffec20ce6b81858141/tests/fuzz/corpus/fuzz_ws2812_rmt"><code>tests/fuzz/corpus/fuzz_ws2812_rmt/</code></a> on GCC and Clang
 (<code>ws2812_rmt_fuzz_ws2812_rmt_corpus</code>): the seeds, and every input that ever broke a promise (name it <code>regress-*</code>), so a
 fixed bug stays fixed. CI fuzzes for 120 s on every pull request, from the seeds plus a corpus it keeps between runs
 (job <code>Host quality / fuzz</code>).</p>
 <h2 id="quality-gates">Quality gates<a class="headerlink" href="#quality-gates" title="Permanent link">&para;</a></h2>
 <p>The <code>Host quality</code> job measures the library code, <code>inc/</code> and <code>src/</code> only (tests and examples are left out), and
 fails when a value is over the limits of this repository's assurance level, <code>high</code> (set in
-<a href="https://github.com/kokeb-labs-drivers/driver-ws2812-rmt/blob/9eb9b92c10d70a1f8b6bc6813b3c94fe50072db7/.kokeb/handbook.yml"><code>.kokeb/handbook.yml</code></a>, defined by the handbook's ADR-0020):</p>
+<a href="https://github.com/kokeb-labs-drivers/driver-ws2812-rmt/blob/8de9a69e9cc177c0e5f396ffec20ce6b81858141/.kokeb/handbook.yml"><code>.kokeb/handbook.yml</code></a>, defined by the handbook's ADR-0020):</p>
 <table>
 <thead>
 <tr>
@@ -1301,23 +1366,23 @@ fails when a value is over the limits of this repository's assurance level, <cod
 | Sanitizers | Clang, <code>-fsanitize=address,undefined -fno-sanitize-recover=all</code>, every CTest | no report |
 | Fuzzing | libFuzzer with ASan and UBSan, 120 s per target | no broken promise |</p>
 <p>The reports are in the run's <code>host-quality-reports</code> artifact and its step summary. To run the gates locally:</p>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="c1"># Coverage (GCC 14 or later), then the complexity limits</span>
-</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>cmake<span class="w"> </span>-S<span class="w"> </span>.<span class="w"> </span>-B<span class="w"> </span>build-cov<span class="w"> </span>-DCMAKE_CXX_COMPILER<span class="o">=</span>g++-14<span class="w"> </span>-DWS2812_RMT_BUILD_TESTS<span class="o">=</span>ON<span class="w"> </span><span class="se">\</span>
-</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="w">  </span>-DCMAKE_CXX_FLAGS<span class="o">=</span><span class="s2">"--coverage -O0 -fcondition-coverage"</span>
-</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a>cmake<span class="w"> </span>--build<span class="w"> </span>build-cov<span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span>ctest<span class="w"> </span>--test-dir<span class="w"> </span>build-cov
-</span><span id="__span-2-5"><a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a>gcovr<span class="w"> </span>--root<span class="w"> </span>.<span class="w"> </span>--filter<span class="w"> </span>inc/<span class="w"> </span>--filter<span class="w"> </span>src/<span class="w"> </span>--merge-lines<span class="w"> </span>--exclude-unreachable-branches<span class="w"> </span>--txt<span class="w"> </span>build-cov
-</span><span id="__span-2-6"><a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a>lizard<span class="w"> </span>-m<span class="w"> </span>-C<span class="w"> </span><span class="m">15</span><span class="w"> </span>-L<span class="w"> </span><span class="m">60</span><span class="w"> </span>-a<span class="w"> </span><span class="m">6</span><span class="w"> </span>inc<span class="w"> </span>src
-</span><span id="__span-2-7"><a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a>
-</span><span id="__span-2-8"><a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a><span class="c1"># Sanitizers (Clang)</span>
-</span><span id="__span-2-9"><a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a>cmake<span class="w"> </span>-S<span class="w"> </span>.<span class="w"> </span>-B<span class="w"> </span>build-san<span class="w"> </span>-DCMAKE_CXX_COMPILER<span class="o">=</span>clang++<span class="w"> </span>-DWS2812_RMT_BUILD_TESTS<span class="o">=</span>ON<span class="w"> </span><span class="se">\</span>
-</span><span id="__span-2-10"><a id="__codelineno-2-10" name="__codelineno-2-10" href="#__codelineno-2-10"></a><span class="w">  </span>-DCMAKE_CXX_FLAGS<span class="o">=</span><span class="s2">"-fsanitize=address,undefined -fno-sanitize-recover=all -O1 -g"</span>
-</span><span id="__span-2-11"><a id="__codelineno-2-11" name="__codelineno-2-11" href="#__codelineno-2-11"></a>cmake<span class="w"> </span>--build<span class="w"> </span>build-san<span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span>ctest<span class="w"> </span>--test-dir<span class="w"> </span>build-san<span class="w"> </span>--output-on-failure
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="c1"># Coverage (GCC 14 or later), then the complexity limits</span>
+</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a>cmake<span class="w"> </span>-S<span class="w"> </span>.<span class="w"> </span>-B<span class="w"> </span>build-cov<span class="w"> </span>-DCMAKE_CXX_COMPILER<span class="o">=</span>g++-14<span class="w"> </span>-DWS2812_RMT_BUILD_TESTS<span class="o">=</span>ON<span class="w"> </span><span class="se">\</span>
+</span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="w">  </span>-DCMAKE_CXX_FLAGS<span class="o">=</span><span class="s2">"--coverage -O0 -fcondition-coverage"</span>
+</span><span id="__span-3-4"><a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a>cmake<span class="w"> </span>--build<span class="w"> </span>build-cov<span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span>ctest<span class="w"> </span>--test-dir<span class="w"> </span>build-cov
+</span><span id="__span-3-5"><a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a>gcovr<span class="w"> </span>--root<span class="w"> </span>.<span class="w"> </span>--filter<span class="w"> </span>inc/<span class="w"> </span>--filter<span class="w"> </span>src/<span class="w"> </span>--merge-lines<span class="w"> </span>--exclude-unreachable-branches<span class="w"> </span>--txt<span class="w"> </span>build-cov
+</span><span id="__span-3-6"><a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a>lizard<span class="w"> </span>-m<span class="w"> </span>-C<span class="w"> </span><span class="m">15</span><span class="w"> </span>-L<span class="w"> </span><span class="m">60</span><span class="w"> </span>-a<span class="w"> </span><span class="m">6</span><span class="w"> </span>inc<span class="w"> </span>src
+</span><span id="__span-3-7"><a id="__codelineno-3-7" name="__codelineno-3-7" href="#__codelineno-3-7"></a>
+</span><span id="__span-3-8"><a id="__codelineno-3-8" name="__codelineno-3-8" href="#__codelineno-3-8"></a><span class="c1"># Sanitizers (Clang)</span>
+</span><span id="__span-3-9"><a id="__codelineno-3-9" name="__codelineno-3-9" href="#__codelineno-3-9"></a>cmake<span class="w"> </span>-S<span class="w"> </span>.<span class="w"> </span>-B<span class="w"> </span>build-san<span class="w"> </span>-DCMAKE_CXX_COMPILER<span class="o">=</span>clang++<span class="w"> </span>-DWS2812_RMT_BUILD_TESTS<span class="o">=</span>ON<span class="w"> </span><span class="se">\</span>
+</span><span id="__span-3-10"><a id="__codelineno-3-10" name="__codelineno-3-10" href="#__codelineno-3-10"></a><span class="w">  </span>-DCMAKE_CXX_FLAGS<span class="o">=</span><span class="s2">"-fsanitize=address,undefined -fno-sanitize-recover=all -O1 -g"</span>
+</span><span id="__span-3-11"><a id="__codelineno-3-11" name="__codelineno-3-11" href="#__codelineno-3-11"></a>cmake<span class="w"> </span>--build<span class="w"> </span>build-san<span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span>ctest<span class="w"> </span>--test-dir<span class="w"> </span>build-san<span class="w"> </span>--output-on-failure
 </span></code></pre></div>
 <p>The fuzz gate runs locally as shown in <a href="#fuzz-tests">Fuzz tests</a>.</p>
-<p>clang-tidy 20 (<a href="https://github.com/kokeb-labs-drivers/driver-ws2812-rmt/blob/9eb9b92c10d70a1f8b6bc6813b3c94fe50072db7/_config/.clang-tidy"><code>_config/.clang-tidy</code></a>: bugprone, CERT, clang-analyzer,
+<p>clang-tidy 20 (<a href="https://github.com/kokeb-labs-drivers/driver-ws2812-rmt/blob/8de9a69e9cc177c0e5f396ffec20ce6b81858141/_config/.clang-tidy"><code>_config/.clang-tidy</code></a>: bugprone, CERT, clang-analyzer,
 cppcoreguidelines, modernize, performance, portability and readability, each disabled check with its reason) and
 cppcheck (strict) run in the <code>C++ lint</code> and <code>Repository checks</code> jobs and fail on any finding.</p>
-<p>The <code>MISRA</code> job (<a href="https://github.com/kokeb-labs-drivers/driver-ws2812-rmt/blob/9eb9b92c10d70a1f8b6bc6813b3c94fe50072db7/.github/workflows/ci-misra.yml"><code>ci-misra.yml</code></a>) runs the shared <code>ru-misra</code> workflow of
+<p>The <code>MISRA</code> job (<a href="https://github.com/kokeb-labs-drivers/driver-ws2812-rmt/blob/8de9a69e9cc177c0e5f396ffec20ce6b81858141/.github/workflows/ci-misra.yml"><code>ci-misra.yml</code></a>) runs the shared <code>ru-misra</code> workflow of
 ci-tools at level <code>high</code>: it traces a host build and the Cortex-M build (<code>ws2812_rmt_optimised_build</code>) of every
 translation unit, checks them against MISRA C++:2023 and the handbook's C++20 profile (the CodeQL coding-standards
 and profile packs, plus the validated clang-tidy and cppcheck checks), and reports each finding against the
@@ -1326,7 +1391,7 @@ its deviation on the line before it (<code>// codeql::misra_deviation_next_line(
 of <code>inc/ws2812_rmt.hpp</code>). Until the repository is public the job runs with <code>open_source_prerelease: true</code>, the
 declaration that the code is released under the licence in <code>LICENSE</code> and is to be published.</p>
 <h2 id="ci-workflows">CI workflows<a class="headerlink" href="#ci-workflows" title="Permanent link">&para;</a></h2>
-<p>Everything runs from <a href="https://github.com/kokeb-labs-drivers/driver-ws2812-rmt/blob/9eb9b92c10d70a1f8b6bc6813b3c94fe50072db7/.github/workflows/ci.yml"><code>ci.yml</code></a>, which calls one workflow file per check and ends in
+<p>Everything runs from <a href="https://github.com/kokeb-labs-drivers/driver-ws2812-rmt/blob/8de9a69e9cc177c0e5f396ffec20ce6b81858141/.github/workflows/ci.yml"><code>ci.yml</code></a>, which calls one workflow file per check and ends in
 the <code>CI gate</code> job, the single required check (<code>CI gate / gate</code>).</p>
 <table>
 <thead>
@@ -1339,6 +1404,10 @@ the <code>CI gate</code> job, the single required check (<code>CI gate / gate</c
 <tr>
 <td>Host tests</td>
 <td>GCC, then Clang (one job), build and run every test above, then build and run <code>examples/host</code> on its own</td>
+</tr>
+<tr>
+<td>Traceability</td>
+<td>Every requirement has a test, every tag names a current requirement, and the results of the linked tests (report only, see <a href="#requirements-and-their-tests">Requirements and their tests</a>)</td>
 </tr>
 <tr>
 <td>Host quality</td>
@@ -1455,13 +1524,13 @@ chip should report. Record the rig and the result in the pull request's bench-st
         
         
           
-          <a href="../diagrams/" class="md-footer__link md-footer__link--next" aria-label="Next: Figures">
+          <a href="../verification/" class="md-footer__link md-footer__link--next" aria-label="Next: Verification">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                Figures
+                Verification
               </div>
             </div>
             <div class="md-footer__button md-icon">

@@ -916,6 +916,8 @@
         
       
         
+      
+        
           
         
       
@@ -1102,6 +1104,8 @@
 <p>The driver inherits the <a href="https://github.com/kokeb-labs/.github/blob/main/standards/driver.md">Kokeb Labs driver contract</a>;
 this page states only what is specific to it.</p>
 <h2 id="promises">Promises<a class="headerlink" href="#promises" title="Permanent link">&para;</a></h2>
+<p>The testable statements behind these promises, and the tests of each one:
+<a href="../verification/">Verification</a>.</p>
 <ul>
 <li>The constructor is <code>noexcept</code>, stores the configuration, does no I/O and cannot fail. The pixels start black.</li>
 <li><code>EnsureInitialized()</code> is the only start-up call. It checks the configuration (<code>InvalidArgument</code>, no port call), lets
