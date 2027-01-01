@@ -36,7 +36,7 @@ concurrency:
 jobs:
   mutation:
     name: Mutation testing
-    uses: kokeb-labs/ci-tools/.github/workflows/ru-mutation.yml@6e1a2c05bdfca17691e7f8ae9861b75cada52d9e  # v1.33.0
+    uses: kokeb-labs/ci-tools/.github/workflows/ru-mutation.yml@b3b7fc638241ed08c8ffdfb1987babe2537a9fb3  # v1.34.0
     permissions:
       contents: read
     with:
