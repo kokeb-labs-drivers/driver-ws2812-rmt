@@ -1,5 +1,6 @@
 // SPDX-License-Identifier: MIT
 // Copyright (c) 2026 Kokeb Labs
+// Verifies: REQ-WS2812RMT-015
 /**
  * @file missing_resolution_hz.cpp
  * @brief Must NOT compile: without `ResolutionHz()` the driver cannot turn nanoseconds into ticks.

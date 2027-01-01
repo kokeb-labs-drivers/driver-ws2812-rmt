@@ -7,6 +7,9 @@ this page states only what is specific to it.
 
 ## Promises
 
+The testable statements behind these promises, and the tests of each one:
+[Verification](verification.md).
+
 - The constructor is `noexcept`, stores the configuration, does no I/O and cannot fail. The pixels start black.
 - `EnsureInitialized()` is the only start-up call. It checks the configuration (`InvalidArgument`, no port call), lets
   the port open its channel and report its tick rate (`Bus`), and resolves the waveform (`TimingUnreachable`). After it

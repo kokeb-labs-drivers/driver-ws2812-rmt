@@ -425,6 +425,7 @@ struct TickBase {
   // The longest low inside a frame: the smallest latch time any document of the variant prints,
   // less 10 percent for the pixel's own threshold spread, and strictly below that.
   const uint64_t gap_ns = cap_ns - (cap_ns / 10U);
+  // Implements: REQ-WS2812RMT-006
   w.max_gap_ticks = static_cast<uint32_t>(detail::CeilTicks(gap_ns, hz) - 1U);
   // The driver's own lows must obey the limit it hands the port.
   if ((w.t0l_ticks > w.max_gap_ticks) || (w.t1l_ticks > w.max_gap_ticks)) {

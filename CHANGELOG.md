@@ -13,6 +13,8 @@ version bump (a minor bump before 1.0).
 
 ### Added
 
+- Requirements (`docs/requirements.yml`, all proposed) traced to host tests, with the generated
+  Verification page (`docs/verification.md`) and a report-only `Traceability` CI job.
 - WS2812_RMT driver, first version: the pixel and wire buffers of a strip with a fixed capacity, the byte encoder
   (colour order, brightness, optional gamma 2.2), and a waveform resolver that converts the datasheet windows of the
   chosen variant to ticks at the port's real rate and refuses a rate that cannot meet them.

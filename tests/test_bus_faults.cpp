@@ -20,6 +20,7 @@ using ws2812_rmt_test::kDocuments;
 using ws2812_rmt_test::MinimalPort;
 using ws2812_rmt_test::PixelChainModel;
 
+// Verifies: REQ-WS2812RMT-003
 TEST_CASE("A failing EnsureInitialized() or ResolutionHz() gives Bus and the "
           "next call starts again") {
   FullPort port;
@@ -38,6 +39,7 @@ TEST_CASE("A failing EnsureInitialized() or ResolutionHz() gives Bus and the "
   CHECK(port.log_lines >= 2);
 }
 
+// Verifies: REQ-WS2812RMT-011
 TEST_CASE("A failed Transmit() leaves the pixels intact; the next Show() "
           "latches the same colours") {
   FullPort port;
@@ -68,6 +70,7 @@ TEST_CASE("A failed Transmit() leaves the pixels intact; the next Show() "
   CHECK(strip->Show().ok());
 }
 
+// Verifies: REQ-WS2812RMT-014
 TEST_CASE("A failing power pin gives Bus, in both directions") {
   FullPort port;
   Ws2812Rmt<FullPort, 2> strip(port);
@@ -82,6 +85,7 @@ TEST_CASE("A failing power pin gives Bus, in both directions") {
   CHECK(port.log_lines >= 2);
 }
 
+// Verifies: REQ-WS2812RMT-006
 TEST_CASE("max_gap_ticks is what the port is given: below the smallest latch time of the "
           "variant's documents, less 10 percent") {
   FullPort v5;
@@ -134,6 +138,7 @@ TEST_CASE("An underrun inside a frame is a gap in the model; one above the "
   }
 }
 
+// Verifies: REQ-WS2812RMT-015
 TEST_CASE("A port without optional hooks compiles and runs; Log is optional") {
   ws2812_rmt_test::MinimalPort port;
   Ws2812Rmt<ws2812_rmt_test::MinimalPort, 3> strip(port);
@@ -142,6 +147,7 @@ TEST_CASE("A port without optional hooks compiles and runs; Log is optional") {
   CHECK_EQ(strip.Show().error, Error::Bus);
 }
 
+// Verifies: REQ-WS2812RMT-012
 TEST_CASE("A frame cut mid-way is latched by a reset before the next frame; without it the "
           "next frame would be shifted") {
   const auto& doc = kDocuments[5]; // b-v5
@@ -174,6 +180,7 @@ TEST_CASE("A frame cut mid-way is latched by a reset before the next frame; with
   CHECK_EQ(port.delayed_us, waited);
 }
 
+// Verifies: REQ-WS2812RMT-012
 TEST_CASE("The reset after a failed send is also inserted before TraceWire(), and once per "
           "failure") {
   const auto& doc = kDocuments[5];
@@ -196,6 +203,7 @@ TEST_CASE("The reset after a failed send is also inserted before TraceWire(), an
   CHECK(model.Latched()[0] == (Colour{0x22, 0x11, 0x33, 0})); // G R B on the wire, as sent
 }
 
+// Verifies: REQ-WS2812RMT-013
 TEST_CASE("A failed PowerOff() still refuses to send: the supply state is in doubt") {
   FullPort port;
   Ws2812Rmt<FullPort, 2> strip(port);

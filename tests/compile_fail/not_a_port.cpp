@@ -1,5 +1,6 @@
 // SPDX-License-Identifier: MIT
 // Copyright (c) 2026 Kokeb Labs
+// Verifies: REQ-WS2812RMT-015
 /**
  * @file not_a_port.cpp
  * @brief Must NOT compile: the driver is constrained by the port concept.

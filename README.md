@@ -378,6 +378,9 @@ every call. CI also builds for Cortex-M and gates coverage, complexity, sanitize
 the handbook rules (`.kokeb/handbook.yml`). See [Testing and CI](docs/testing.md), which lists every gate and its
 limit.
 
+**Requirements traced to host tests; not verified on hardware; not certified.** The list of
+requirements and the tests of each one: [Verification](docs/verification.md).
+
 ## License
 
 MIT. See [LICENSE](LICENSE).

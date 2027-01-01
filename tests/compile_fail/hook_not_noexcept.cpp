@@ -1,5 +1,6 @@
 // SPDX-License-Identifier: MIT
 // Copyright (c) 2026 Kokeb Labs
+// Verifies: REQ-WS2812RMT-015
 /**
  * @file hook_not_noexcept.cpp
  * @brief Must NOT compile: a Transmit hook that is not noexcept breaks the port contract, so the

@@ -34,6 +34,7 @@ Config SlowCustom() noexcept {
 
 } // namespace
 
+// Verifies: REQ-WS2812RMT-012
 TEST_CASE("After a failed send the wait is longer than the reset, also when the reset is not a "
           "whole number of microseconds") {
   FullPort port;
