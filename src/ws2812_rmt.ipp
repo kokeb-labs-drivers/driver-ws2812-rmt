@@ -21,6 +21,7 @@ Result<void> Ws2812Rmt<Port, PixelCapacity>::EnsureInitialized() noexcept {
   return Result<void>::Success();
 }
 
+// Implements: REQ-WS2812RMT-004
 template <Ws2812RmtPort Port, size_t PixelCapacity>
   requires detail::NonZeroSize<PixelCapacity>
 Result<void> Ws2812Rmt<Port, PixelCapacity>::initialize() noexcept {
@@ -91,6 +92,7 @@ uint32_t Ws2812Rmt<Port, PixelCapacity>::timeoutMs(size_t bytes) const noexcept 
   return static_cast<uint32_t>(((ns + 999'999U) / 1'000'000U) + config_.transmit_slack_ms);
 }
 
+// Implements: REQ-WS2812RMT-001, REQ-WS2812RMT-007
 template <Ws2812RmtPort Port, size_t PixelCapacity>
   requires detail::NonZeroSize<PixelCapacity>
 Result<void> Ws2812Rmt<Port, PixelCapacity>::Show() noexcept {
@@ -113,6 +115,7 @@ Result<void> Ws2812Rmt<Port, PixelCapacity>::Show() noexcept {
   return send(std::span<const uint8_t>(wire), "ws2812_rmt: the frame was not sent");
 }
 
+// Implements: REQ-WS2812RMT-012
 template <Ws2812RmtPort Port, size_t PixelCapacity>
   requires detail::NonZeroSize<PixelCapacity>
 uint32_t Ws2812Rmt<Port, PixelCapacity>::resetUs() const noexcept {
@@ -120,6 +123,7 @@ uint32_t Ws2812Rmt<Port, PixelCapacity>::resetUs() const noexcept {
          1U;
 }
 
+// Implements: REQ-WS2812RMT-011
 template <Ws2812RmtPort Port, size_t PixelCapacity>
   requires detail::NonZeroSize<PixelCapacity>
 Result<void> Ws2812Rmt<Port, PixelCapacity>::send(std::span<const uint8_t> bytes,
@@ -138,6 +142,7 @@ Result<void> Ws2812Rmt<Port, PixelCapacity>::send(std::span<const uint8_t> bytes
   return Result<void>::Success();
 }
 
+// Implements: REQ-WS2812RMT-013
 template <Ws2812RmtPort Port, size_t PixelCapacity>
   requires detail::NonZeroSize<PixelCapacity>
 Result<void> Ws2812Rmt<Port, PixelCapacity>::TraceWire(std::span<const uint8_t> bytes) noexcept {
@@ -153,6 +158,7 @@ Result<void> Ws2812Rmt<Port, PixelCapacity>::TraceWire(std::span<const uint8_t> 
   return send(bytes, "ws2812_rmt: the raw bytes were not sent");
 }
 
+// Implements: REQ-WS2812RMT-001, REQ-WS2812RMT-014
 template <Ws2812RmtPort Port, size_t PixelCapacity>
   requires detail::NonZeroSize<PixelCapacity>
 Result<void> Ws2812Rmt<Port, PixelCapacity>::PowerOn() noexcept {
@@ -172,6 +178,7 @@ Result<void> Ws2812Rmt<Port, PixelCapacity>::PowerOn() noexcept {
   }
 }
 
+// Implements: REQ-WS2812RMT-013
 template <Ws2812RmtPort Port, size_t PixelCapacity>
   requires detail::NonZeroSize<PixelCapacity>
 Result<void> Ws2812Rmt<Port, PixelCapacity>::PowerOff() noexcept {

@@ -37,6 +37,7 @@ TEST_CASE("RGBW: the white byte goes where the order says") {
   CHECK(out == (std::array<uint8_t, 4>{1, 2, 3, 4}));
 }
 
+// Verifies: REQ-WS2812RMT-007
 TEST_CASE("A frame is the pixels back to back, pixel 0 first") {
   const std::array<Colour, 3> px = {Colour{1, 2, 3, 0}, Colour{4, 5, 6, 0}, Colour{7, 8, 9, 0}};
   std::array<uint8_t, 9> wire{};
@@ -46,6 +47,7 @@ TEST_CASE("A frame is the pixels back to back, pixel 0 first") {
   CHECK(wire == (std::array<uint8_t, 9>{2, 1, 3, 5, 4, 6, 8, 7, 9}));
 }
 
+// Verifies: REQ-WS2812RMT-008
 TEST_CASE("Brightness 0 and 255, and the gamma-then-brightness order") {
   std::array<uint8_t, 3> out{};
   const Colour c{255, 128, 1, 0};
@@ -99,6 +101,7 @@ TEST_CASE("IsValidOrder: counts, repeats, white in a three-channel order, "
   CHECK(!IsValidOrder(o));
 }
 
+// Verifies: REQ-WS2812RMT-007
 TEST_CASE("All six RGB orders and all twenty-four RGBW orders encode and "
           "decode back") {
   const std::array<Colour, 4> px = {Colour{10, 20, 30, 40}, Colour{255, 0, 128, 7},
@@ -134,6 +137,7 @@ TEST_CASE("All six RGB orders and all twenty-four RGBW orders encode and "
   CHECK_EQ(rgbw_orders, 24);
 }
 
+// Verifies: REQ-WS2812RMT-007
 TEST_CASE("Wire length is pixels times channels; DecodeWire stops at the "
           "shorter side") {
   const std::array<Colour, 3> px = {Colour{1, 2, 3, 4}, Colour{5, 6, 7, 8}, Colour{9, 10, 11, 12}};

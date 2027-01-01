@@ -67,6 +67,7 @@ TEST_CASE("The gamma table equals std::pow, is monotone, and has its endpoints")
   CHECK_EQ(ApplyGamma(100, ws2812_rmt_test::RawEnum<Gamma>(9)), 100U);
 }
 
+// Verifies: REQ-WS2812RMT-008
 TEST_CASE("Gamma is applied before brightness") {
   for (uint32_t v = 0; v < 256U; v += 5U) {
     for (uint32_t b = 0; b < 256U; b += 7U) {

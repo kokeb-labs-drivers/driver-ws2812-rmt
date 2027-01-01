@@ -107,6 +107,7 @@ TEST_CASE("NsToTicks equals the reference on a grid, halves up") {
   CHECK_EQ(NsToTicks(75, 20'000'000), 2U);
 }
 
+// Verifies: REQ-WS2812RMT-004
 TEST_CASE("Every named variant at every rate: unreachable, or inside every "
           "document of the variant") {
   int32_t reachable = 0;
@@ -147,6 +148,7 @@ TEST_CASE("The recommended and the minimum rate reach every named variant") {
   }
 }
 
+// Verifies: REQ-WS2812RMT-005
 TEST_CASE("Rates the profile cannot meet are reported, never turned into a bad "
           "waveform") {
   CHECK_EQ(ResolveWaveform(ProfileTiming(Variant::Ws2812bPreV5), 5'000'000, 0).error,
@@ -212,6 +214,7 @@ TEST_CASE("The period minimum lengthens the low of a bit; a period maximum "
   CHECK_EQ(ResolveWaveform(raise, 20'000'000, 0).error, Error::TimingUnreachable);
 }
 
+// Verifies: REQ-WS2812RMT-004
 TEST_CASE("The reset is strictly above the minimum and follows reset_us") {
   const Timing t = ProfileTiming(Variant::Ws2812bV5);
   for (const uint32_t hz : {10'000'000U, 20'000'000U, 40'000'000U, 1'000'000'000U}) {
@@ -285,6 +288,7 @@ TEST_CASE("WaveformInWindow truth table: the V5 nominals fit no WS2812B document
   CHECK(!WaveformInWindow(Variant::Ws2812bV5, old.value));
 }
 
+// Verifies: REQ-WS2812RMT-004
 TEST_CASE("Hostile rates: a swept rate never yields an out-of-window waveform") {
   uint32_t hz = 1'500'000;
   for (int32_t i = 0; i < 400; ++i) {

@@ -1,5 +1,6 @@
 // SPDX-License-Identifier: MIT
 // Copyright (c) 2026 Kokeb Labs
+// Verifies: REQ-WS2812RMT-015
 /**
  * @file transmit_narrowed.cpp
  * @brief Must NOT compile: a Transmit hook whose timeout parameter is narrower than `uint32_t`

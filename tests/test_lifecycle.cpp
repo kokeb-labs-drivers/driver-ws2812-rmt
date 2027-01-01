@@ -45,6 +45,7 @@ Config CustomLike(Variant v) {
 
 } // namespace
 
+// Verifies: REQ-WS2812RMT-001
 TEST_CASE("Construction does no I/O; calls before EnsureInitialized() return "
           "NotInitialized") {
   FullPort port;
@@ -79,6 +80,7 @@ TEST_CASE("The setters work before start-up and only store") {
   CHECK_EQ(port.transmit_calls + port.init_calls, 0);
 }
 
+// Verifies: REQ-WS2812RMT-009
 TEST_CASE("An index out of range is InvalidArgument and changes nothing") {
   FullPort port;
   Ws2812Rmt<FullPort, 8> strip(port);
@@ -89,6 +91,7 @@ TEST_CASE("An index out of range is InvalidArgument and changes nothing") {
   CHECK(strip.GetPixel(7).value == (Colour{5, 5, 5, 5}));
 }
 
+// Verifies: REQ-WS2812RMT-003
 TEST_CASE("EnsureInitialized() starts the port once and resolves the waveform") {
   FullPort port;
   Ws2812Rmt<FullPort, 8> strip(port);
@@ -108,6 +111,7 @@ TEST_CASE("EnsureInitialized() starts the port once and resolves the waveform") 
   CHECK(port.last_wave == w.value);
 }
 
+// Verifies: REQ-WS2812RMT-005
 TEST_CASE("A port rate the timing cannot meet gives TimingUnreachable and no frame") {
   FullPort port;
   port.resolution_hz = 5'000'000;
@@ -127,6 +131,7 @@ TEST_CASE("A port rate the timing cannot meet gives TimingUnreachable and no fra
   }
 }
 
+// Verifies: REQ-WS2812RMT-005
 TEST_CASE("A named variant below kMinResolutionHz is refused: at 10 MHz the V5 profile sits on a "
           "window edge and a clock error of 1000 ppm leaves it") {
   for (const Variant v :
@@ -157,6 +162,7 @@ TEST_CASE("A named variant below kMinResolutionHz is refused: at 10 MHz the V5 p
   CHECK(custom.EnsureInitialized().ok());
 }
 
+// Verifies: REQ-WS2812RMT-002
 TEST_CASE("An invalid configuration is refused before any I/O") {
   FullPort port;
   Config c = Config::Default();
@@ -168,6 +174,7 @@ TEST_CASE("An invalid configuration is refused before any I/O") {
   CHECK(!strip.IsInitialized());
 }
 
+// Verifies: REQ-WS2812RMT-002
 TEST_CASE("Validate() rejects each bad field") {
   Config c = Config::Default();
   c.variant = ws2812_rmt_test::RawEnum<Variant>(9);
@@ -224,6 +231,7 @@ TEST_CASE("Validate() rejects each bad field") {
   CHECK(Rejects(c));
 }
 
+// Verifies: REQ-WS2812RMT-002
 TEST_CASE("Validate() rejects each inconsistent Custom timing and accepts a "
           "consistent one") {
   Config good = CustomLike(Variant::Ws2812bV5);
@@ -286,6 +294,7 @@ TEST_CASE("Validate() rejects each inconsistent Custom timing and accepts a "
   CHECK(Rejects(c));
 }
 
+// Verifies: REQ-WS2812RMT-004
 TEST_CASE("Custom with the numbers of a named profile gives that profile's "
           "waveform") {
   for (const Variant v : kNamed) {
@@ -329,6 +338,7 @@ TEST_CASE("Length follows pixel_count, ChannelsPerPixel follows the variant "
   CHECK_EQ(strip3.EnsureInitialized().error, Error::InvalidArgument);
 }
 
+// Verifies: REQ-WS2812RMT-008
 TEST_CASE("Brightness and gamma change what is sent, not what is stored") {
   FullPort port;
   Ws2812Rmt<FullPort, 2> strip(port);
@@ -348,6 +358,7 @@ TEST_CASE("Brightness and gamma change what is sent, not what is stored") {
   CHECK_EQ(port.last_wire[0], kGamma22[100]);
 }
 
+// Verifies: REQ-WS2812RMT-014
 TEST_CASE("Power control works with the hook and is Unsupported without it") {
   FullPort port;
   Config c = Config::Default();
@@ -378,6 +389,7 @@ TEST_CASE("Power control works with the hook and is Unsupported without it") {
   CHECK_EQ(plain.PowerOff().error, Error::Unsupported);
 }
 
+// Verifies: REQ-WS2812RMT-013
 TEST_CASE("A port with a supply hook starts unpowered: Show() and TraceWire() before PowerOn() "
           "send nothing") {
   FullPort port;
@@ -392,6 +404,7 @@ TEST_CASE("A port with a supply hook starts unpowered: Show() and TraceWire() be
   CHECK_EQ(port.transmit_calls, 1);
 }
 
+// Verifies: REQ-WS2812RMT-013
 TEST_CASE("After a failed PowerOn() the strip is still unpowered: nothing is sent") {
   FullPort port;
   Ws2812Rmt<FullPort, 2> strip(port);
@@ -421,6 +434,7 @@ TEST_CASE("The driver version getters follow the generated header") {
   CHECK(std::string_view(GetDriverVersion()).starts_with("0."));
 }
 
+// Verifies: REQ-WS2812RMT-001
 TEST_CASE("TraceWire() sends the bytes as given, GetLastWire() shows what "
           "Show() encoded") {
   FullPort port;

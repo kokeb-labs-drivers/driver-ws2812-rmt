@@ -45,6 +45,7 @@ TEST_CASE("A cascade of at least 1024 pixels refreshes at 30 frames per second")
   CHECK_EQ(TicksToNs(5, 0), 0U);
 }
 
+// Verifies: REQ-WS2812RMT-010
 TEST_CASE("The port timeout is the frame time in milliseconds, rounded up, "
           "plus the slack") {
   FullPort port;

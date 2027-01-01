@@ -1,5 +1,6 @@
 // SPDX-License-Identifier: MIT
 // Copyright (c) 2026 Kokeb Labs
+// Verifies: REQ-WS2812RMT-015
 /**
  * @file log_wrong_parameters.cpp
  * @brief Must NOT compile: a `Log` hook with the wrong parameters is a mistake, not "no hook"

@@ -92,6 +92,7 @@ void CheckRange(const char* what, const Range& r, const Win& w) {
 
 } // namespace
 
+// Verifies: REQ-WS2812RMT-004
 TEST_CASE("Every profile window equals the intersection of its documents") {
   for (const Variant v : kNamed) {
     const Timing t = ProfileTiming(v);
@@ -108,6 +109,7 @@ TEST_CASE("Every profile window equals the intersection of its documents") {
   }
 }
 
+// Verifies: REQ-WS2812RMT-006
 TEST_CASE("The in-frame gap limit stays below the smallest latch time of every document of the "
           "variant, with a 10 percent margin, at every rate") {
   const std::array<uint32_t, 4> rates = {16'000'000, 20'000'000, 40'000'000, 80'000'000};

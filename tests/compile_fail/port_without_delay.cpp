@@ -1,5 +1,6 @@
 // SPDX-License-Identifier: MIT
 // Copyright (c) 2026 Kokeb Labs
+// Verifies: REQ-WS2812RMT-015
 /**
  * @file port_without_delay.cpp
  * @brief Must NOT compile: `DelayUs()` is a required hook, because the driver waits a full reset
